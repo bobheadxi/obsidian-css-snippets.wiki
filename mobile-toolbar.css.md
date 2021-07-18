@@ -1,4 +1,4 @@
-Floating mobile toolbar. Looks nice if you're using a tablet with an external keyboard.
+Floating toolbar on mobile. Looks nice if you're using a tablet with an external keyboard.
 
 ![IMG_0096](https://user-images.githubusercontent.com/23356519/126065692-6d07afaf-9a7e-4a4a-91c7-9642cc401bb0.jpg)
 
