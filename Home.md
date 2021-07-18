@@ -1,1 +1,1 @@
-Welcome to the obsidian-css-snippets wiki!
+This repository is home to my [Obsidian.md](https://obsidian.md/) CSS snippets and theme customizations.
