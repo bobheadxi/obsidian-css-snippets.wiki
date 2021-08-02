@@ -1,3 +1,5 @@
+https://github.com/bobheadxi/obsidian-css-snippets/blob/main/preview-vertical.css
+
 Vertically "centers" content in previews based on the size of a document.
 The larger a document, the less it gets "pushed" down.
 
