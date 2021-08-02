@@ -1,3 +1,5 @@
+https://github.com/bobheadxi/obsidian-css-snippets/blob/main/theme-minimal.css
+
 Customizations for [Minimal](https://github.com/kepano/obsidian-minimal) for an even cleaner experience.
 
 Best used with the following settings in [Minimal Theme Settings](https://github.com/kepano/obsidian-minimal-settings):
